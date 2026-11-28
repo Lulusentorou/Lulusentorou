@@ -11,6 +11,7 @@
 - i don't talk a lot with peoples unless i feel comfortable with ( even if i'm comfortable i can be very quiet or talk a little )
 - i don't mind cuddles and kisses ^o^
 - cuddles always comforting me
+- i speak french :>
 - i can suffer of mood swings so yeah bleh. 
 - i may or may not accept your friend request if i didn't interacted with ya
 - i'm 16 yrs ( 07/12/2009 (or - 12/07/2009 in mm/dd) )
