@@ -18,6 +18,7 @@
 - i'm a fictkin of Scarlet but not only Scarlet...
 - i can easily daydreaming so if i don't talk that's normal
 - i'm often off tab so maaaaaybe whisper to me 👍
+> for more infos go on my strawpage and after pronouns.cc page 
 <img width="498" height="498" alt="WLuQGZBmmcUBAWd3cc" src="https://github.com/user-attachments/assets/b43c0a6e-5655-48be-a251-8746f9d65427" />
 
 
