@@ -12,7 +12,7 @@
 - i don't mind cuddles, hugs and kisses ^o^
 - cuddles always comforting me
 - i speak french :>
-- i can suffer of mood swings so yeah bleh. 
+- i suffer of frequent mood swings so yeah bleh. 
 - i may or may not accept your friend request if i didn't interacted with ya
 - i'm 17 yrs ( 07/12/2009 (or - 12/07/2009 in mm/dd) )
 - i don't have DNI on pony town...
