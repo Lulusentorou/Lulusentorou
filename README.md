@@ -27,3 +27,7 @@ random stamps :
 
 
 have a good day ^_^
+
+my scarlet sona (art by me) :
+<img width="1240" height="1754" alt="bafkreihv5t5o4ubntibhqhmqhbomnarrabpelyaqm7vegshjoafaq6zh4a" src="https://github.com/user-attachments/assets/7db47db7-32c6-4410-8b10-5e193769cb68" />
+<img width="1240" height="1754" alt="bafkreifxqesmlngussty66swhcoyqcssm6nvwo4qkauaslgnfw4b4zom5y" src="https://github.com/user-attachments/assets/f326f0bf-1fc7-4733-be18-5eca4b756094" />
