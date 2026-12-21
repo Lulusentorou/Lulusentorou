@@ -17,7 +17,7 @@
 - i'm 17 yrs ( 07/12/2009 (or - 12/07/2009 in mm/dd) )
 - i don't have DNI on pony town...
 - i'm a fullkin of Scarlet by copinglink...
-- i can easily daydreaming so if i don't talk that's normal
+- i can easily daydreaming so if i don't talk that's normal, even without that i talk rarely or never, it depends
 - i'm often off tab so maaaaaybe whisper to me 👍
 - i won't accept party request if yall didn't asked me for.
 > for more infos go on my strawpage and after pronouns.cc page
