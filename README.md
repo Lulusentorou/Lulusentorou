@@ -13,7 +13,7 @@ random stamps :
 - i don't mind cuddles, hugs and kisses ^o^
 - cuddles always comforting me
 - i speak french :>
-- i suffer of frequent mood swings so yeah bleh. 
+- i suffer of frequent mood swings so yeah bleh IWC. 
 - i may or may not accept your friend request if i didn't interacted with ya
 - i'm 17 yrs old ( 07/12/2009 (or - 12/07/2009 in mm/dd) )
 - i don't have DNI on pony town... but still people under 14 IWC.
