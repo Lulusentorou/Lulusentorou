@@ -8,7 +8,7 @@ random stamps :
 **hi hiiii :D**
 
 
-- i'm an very anxious person so the interaction can be very weird or limited...
+- i'm an very anxious person socially so the interaction can be very weird or limited...
 - i don't talk a lot with peoples unless i feel comfortable with ( even if i'm comfortable i can be very quiet or talk a little )
 - i don't mind cuddles, people hidding and kisses ^o^
 - cuddles always comforting me
